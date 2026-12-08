@@ -1,0 +1,397 @@
+{
+  "method": "Greedy multi-start on 1-second samples; selected routes validated at every configured routing update. ISLs only, directed edges. Not a global optimum.",
+  "unique_country_pairs_unordered": true,
+  "unique_endpoints": true,
+  "max_data_flows_on_one_directed_isl": 4,
+  "flows": [
+    {
+      "flow_id": 0,
+      "source_id": 1603,
+      "target_id": 1598,
+      "source_city": "Kunming",
+      "source_country": "CN",
+      "target_city": "Guadalajara",
+      "target_country": "MX",
+      "mean_isl_hops": 7.9239999999998005,
+      "shared_time_pct": 90.43333333333106
+    },
+    {
+      "flow_id": 1,
+      "source_id": 1586,
+      "target_id": 1588,
+      "source_city": "Beijing",
+      "source_country": "CN",
+      "target_city": "New-York-Newark",
+      "target_country": "US",
+      "mean_isl_hops": 14.88500000000017,
+      "shared_time_pct": 99.9999999999999
+    },
+    {
+      "flow_id": 2,
+      "source_id": 1592,
+      "target_id": 1601,
+      "source_city": "Wuhan",
+      "source_country": "CN",
+      "target_city": "Montréal",
+      "target_country": "CA",
+      "mean_isl_hops": 14.860999999999864,
+      "shared_time_pct": 99.9999999999999
+    },
+    {
+      "flow_id": 3,
+      "source_id": 1593,
+      "target_id": 1597,
+      "source_city": "Thành-Pho-Ho-Chí-Minh-(Ho-Chi-Minh-City)",
+      "source_country": "VN",
+      "target_city": "Washington--D.C.",
+      "target_country": "US",
+      "mean_isl_hops": 13.297666666667244,
+      "shared_time_pct": 99.9999999999999
+    },
+    {
+      "flow_id": 4,
+      "source_id": 1587,
+      "target_id": 1584,
+      "source_city": "Kinki-M.M.A.-(Osaka)",
+      "source_country": "JP",
+      "target_city": "São-Paulo",
+      "target_country": "BR",
+      "mean_isl_hops": 10.048666666666676,
+      "shared_time_pct": 44.56666666666557
+    },
+    {
+      "flow_id": 5,
+      "source_id": 1600,
+      "target_id": 1589,
+      "source_city": "Monterrey",
+      "source_country": "MX",
+      "target_city": "Kolkata-(Calcutta)",
+      "target_country": "IN",
+      "mean_isl_hops": 11.321999999999834,
+      "shared_time_pct": 99.9999999999999
+    },
+    {
+      "flow_id": 6,
+      "source_id": 1595,
+      "target_id": 1599,
+      "source_city": "Dallas-Fort-Worth",
+      "source_country": "US",
+      "target_city": "Chittagong",
+      "target_country": "BD",
+      "mean_isl_hops": 11.89499999999959,
+      "shared_time_pct": 99.9999999999999
+    },
+    {
+      "flow_id": 7,
+      "source_id": 1602,
+      "target_id": 1596,
+      "source_city": "Medellín",
+      "source_country": "CO",
+      "target_city": "Suzhou--Jiangsu",
+      "target_country": "CN",
+      "mean_isl_hops": 9.096666666666813,
+      "shared_time_pct": 88.96666666666407
+    },
+    {
+      "flow_id": 8,
+      "source_id": 1585,
+      "target_id": 1590,
+      "source_city": "Ciudad-de-México-(Mexico-City)",
+      "source_country": "MX",
+      "target_city": "Jakarta",
+      "target_country": "ID",
+      "mean_isl_hops": 10.041333333333553,
+      "shared_time_pct": 87.13333333333031
+    },
+    {
+      "flow_id": 9,
+      "source_id": 1594,
+      "target_id": 1591,
+      "source_city": "Belo-Horizonte",
+      "source_country": "BR",
+      "target_city": "Bangalore",
+      "target_country": "IN",
+      "mean_isl_hops": 19.155,
+      "shared_time_pct": 0.0
+    }
+  ],
+  "overlap": [
+    {
+      "flow_a": 0,
+      "flow_b": 1,
+      "shared_time_pct": 90.43333333333106,
+      "mean_common_isl_hops": 2.288666666666755
+    },
+    {
+      "flow_a": 0,
+      "flow_b": 2,
+      "shared_time_pct": 36.066666666666045,
+      "mean_common_isl_hops": 1.3303333333333358
+    },
+    {
+      "flow_a": 0,
+      "flow_b": 3,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 0,
+      "flow_b": 4,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 0,
+      "flow_b": 5,
+      "shared_time_pct": 16.266666666666808,
+      "mean_common_isl_hops": 0.16266666666666807
+    },
+    {
+      "flow_a": 0,
+      "flow_b": 6,
+      "shared_time_pct": 16.266666666666808,
+      "mean_common_isl_hops": 0.16266666666666807
+    },
+    {
+      "flow_a": 0,
+      "flow_b": 7,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 0,
+      "flow_b": 8,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 0,
+      "flow_b": 9,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 1,
+      "flow_b": 2,
+      "shared_time_pct": 99.9999999999999,
+      "mean_common_isl_hops": 10.440333333333234
+    },
+    {
+      "flow_a": 1,
+      "flow_b": 3,
+      "shared_time_pct": 99.9999999999999,
+      "mean_common_isl_hops": 7.701666666666455
+    },
+    {
+      "flow_a": 1,
+      "flow_b": 4,
+      "shared_time_pct": 35.599999999999405,
+      "mean_common_isl_hops": 0.35599999999999404
+    },
+    {
+      "flow_a": 1,
+      "flow_b": 5,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 1,
+      "flow_b": 6,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 1,
+      "flow_b": 7,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 1,
+      "flow_b": 8,
+      "shared_time_pct": 70.43333333333076,
+      "mean_common_isl_hops": 0.8116666666666339
+    },
+    {
+      "flow_a": 1,
+      "flow_b": 9,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 2,
+      "flow_b": 3,
+      "shared_time_pct": 99.9999999999999,
+      "mean_common_isl_hops": 7.923000000000375
+    },
+    {
+      "flow_a": 2,
+      "flow_b": 4,
+      "shared_time_pct": 35.599999999999405,
+      "mean_common_isl_hops": 0.35599999999999404
+    },
+    {
+      "flow_a": 2,
+      "flow_b": 5,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 2,
+      "flow_b": 6,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 2,
+      "flow_b": 7,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 2,
+      "flow_b": 8,
+      "shared_time_pct": 70.43333333333076,
+      "mean_common_isl_hops": 0.8116666666666339
+    },
+    {
+      "flow_a": 2,
+      "flow_b": 9,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 3,
+      "flow_b": 4,
+      "shared_time_pct": 39.799999999999166,
+      "mean_common_isl_hops": 0.5773333333333182
+    },
+    {
+      "flow_a": 3,
+      "flow_b": 5,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 3,
+      "flow_b": 6,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 3,
+      "flow_b": 7,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 3,
+      "flow_b": 8,
+      "shared_time_pct": 67.16666666666427,
+      "mean_common_isl_hops": 0.778999999999969
+    },
+    {
+      "flow_a": 3,
+      "flow_b": 9,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 4,
+      "flow_b": 5,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 4,
+      "flow_b": 6,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 4,
+      "flow_b": 7,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 4,
+      "flow_b": 8,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 4,
+      "flow_b": 9,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 5,
+      "flow_b": 6,
+      "shared_time_pct": 99.9999999999999,
+      "mean_common_isl_hops": 6.9936666666668525
+    },
+    {
+      "flow_a": 5,
+      "flow_b": 7,
+      "shared_time_pct": 33.2666666666662,
+      "mean_common_isl_hops": 1.1626666666666536
+    },
+    {
+      "flow_a": 5,
+      "flow_b": 8,
+      "shared_time_pct": 7.10000000000001,
+      "mean_common_isl_hops": 0.21299999999999916
+    },
+    {
+      "flow_a": 5,
+      "flow_b": 9,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 6,
+      "flow_b": 7,
+      "shared_time_pct": 88.96666666666407,
+      "mean_common_isl_hops": 3.3739999999999006
+    },
+    {
+      "flow_a": 6,
+      "flow_b": 8,
+      "shared_time_pct": 40.53333333333246,
+      "mean_common_isl_hops": 1.1990000000000272
+    },
+    {
+      "flow_a": 6,
+      "flow_b": 9,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 7,
+      "flow_b": 8,
+      "shared_time_pct": 46.533333333332116,
+      "mean_common_isl_hops": 1.693666666666624
+    },
+    {
+      "flow_a": 7,
+      "flow_b": 9,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    },
+    {
+      "flow_a": 8,
+      "flow_b": 9,
+      "shared_time_pct": 0.0,
+      "mean_common_isl_hops": 0.0
+    }
+  ],
+  "route_validation": {
+    "network": "starlink_550_selected_20cities_37747c5a4ef8_algorithm_free_one_only_over_isls",
+    "duration_s": 300,
+    "update_interval_ms": 100,
+    "num_satellites": 1584,
+    "ordered_fstate_content_sha256": "683f940e945d07deee1fa954a1ba99c1856e0631bb8e46aa08db52b6741f1da1"
+  }
+}

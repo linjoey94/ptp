@@ -1,0 +1,101 @@
+local_id,city,country_or_area,iso_alpha2,region
+0,Tokyo,Japan,JP,Asia
+1,Delhi,India,IN,Asia
+2,Shanghai,China,CN,Asia
+3,São-Paulo,Brazil,BR,Americas
+4,Mumbai-(Bombay),India,IN,Asia
+5,Ciudad-de-México-(Mexico-City),Mexico,MX,Americas
+6,Beijing,China,CN,Asia
+7,Kinki-M.M.A.-(Osaka),Japan,JP,Asia
+8,Al-Qahirah-(Cairo),Egypt,EG,Africa
+9,New-York-Newark,United States,US,Americas
+10,Dhaka,Bangladesh,BD,Asia
+11,Karachi,Pakistan,PK,Asia
+12,Buenos-Aires,Argentina,AR,Americas
+13,Kolkata-(Calcutta),India,IN,Asia
+14,Istanbul,Türkiye,TR,Asia
+15,Chongqing,China,CN,Asia
+16,Lagos,Nigeria,NG,Africa
+17,Manila,Philippines,PH,Asia
+18,Rio-de-Janeiro,Brazil,BR,Americas
+19,Guangzhou--Guangdong,China,CN,Asia
+20,Los-Angeles-Long-Beach-Santa-Ana,United States,US,Americas
+21,Moskva-(Moscow),Russian Federation,RU,Europe
+22,Kinshasa,Democratic Republic of the Congo,CD,Africa
+23,Tianjin,China,CN,Asia
+24,Paris,France,FR,Europe
+25,Shenzhen,China,CN,Asia
+26,Jakarta,Indonesia,ID,Asia
+27,London,United Kingdom,GB,Europe
+28,Bangalore,India,IN,Asia
+29,Lima,Peru,PE,Americas
+30,Chennai-(Madras),India,IN,Asia
+31,Seoul,Republic of Korea,KR,Asia
+32,Bogotá,Colombia,CO,Americas
+33,Chukyo-M.M.A.-(Nagoya),Japan,JP,Asia
+34,Johannesburg,South Africa,ZA,Africa
+35,Krung-Thep-(Bangkok),Thailand,TH,Asia
+36,Hyderabad,India,IN,Asia
+37,Chicago,United States,US,Americas
+38,Lahore,Pakistan,PK,Asia
+39,Tehran,Iran,IR,Asia
+40,Wuhan,China,CN,Asia
+41,Chengdu,China,CN,Asia
+42,Dongguan,China,CN,Asia
+43,Nanjing--Jiangsu,China,CN,Asia
+44,Ahmadabad,India,IN,Asia
+45,Hong-Kong,Hong Kong,HK,Asia
+46,Thành-Pho-Ho-Chí-Minh-(Ho-Chi-Minh-City),Viet Nam,VN,Asia
+47,Foshan,China,CN,Asia
+48,Kuala-Lumpur,Malaysia,MY,Asia
+49,Baghdad,Iraq,IQ,Asia
+50,Santiago,Chile,CL,Americas
+51,Hangzhou,China,CN,Asia
+52,Ar-Riyadh-(Riyadh),Saudi Arabia,SA,Asia
+53,Shenyang,China,CN,Asia
+54,Madrid,Spain,ES,Europe
+55,Xi'an--Shaanxi,China,CN,Asia
+56,Toronto,Canada,CA,Americas
+57,Miami,United States,US,Americas
+58,Pune-(Poona),India,IN,Asia
+59,Belo-Horizonte,Brazil,BR,Americas
+60,Dallas-Fort-Worth,United States,US,Americas
+61,Surat,India,IN,Asia
+62,Houston,United States,US,Americas
+63,Singapore,Singapore,SG,Asia
+64,Philadelphia,United States,US,Americas
+65,Kitakyushu-Fukuoka-M.M.A.,Japan,JP,Asia
+66,Luanda,Angola,AO,Africa
+67,Suzhou--Jiangsu,China,CN,Asia
+68,Haerbin,China,CN,Asia
+69,Barcelona,Spain,ES,Europe
+70,Atlanta,United States,US,Americas
+71,Al-Khartum-(Khartoum),Sudan,SD,Africa
+72,Dar-es-Salaam,United Republic of Tanzania,TZ,Africa
+73,Sankt-Peterburg-(Saint-Petersburg),Russian Federation,RU,Europe
+74,Washington--D.C.,United States,US,Americas
+75,Abidjan,Côte d’Ivoire,CI,Africa
+76,Guadalajara,Mexico,MX,Americas
+77,Yangon,Myanmar,MM,Asia
+78,Al-Iskandariyah-(Alexandria),Egypt,EG,Africa
+79,Ankara,Türkiye,TR,Asia
+80,Kabul,Afghanistan,AF,Asia
+81,Qingdao,China,CN,Asia
+82,Chittagong,Bangladesh,BD,Asia
+83,Monterrey,Mexico,MX,Americas
+84,Sydney,Australia,AU,Oceania
+85,Dalian,China,CN,Asia
+86,Xiamen,China,CN,Asia
+87,Zhengzhou,China,CN,Asia
+88,Boston,United States,US,Americas
+89,Melbourne,Australia,AU,Oceania
+90,Brasília,Brazil,BR,Americas
+91,Jiddah,Saudi Arabia,SA,Asia
+92,Phoenix-Mesa,United States,US,Americas
+93,Ji'nan--Shandong,China,CN,Asia
+94,Montréal,Canada,CA,Americas
+95,Shantou,China,CN,Asia
+96,Nairobi,Kenya,KE,Africa
+97,Medellín,Colombia,CO,Americas
+98,Fortaleza,Brazil,BR,Americas
+99,Kunming,China,CN,Asia
